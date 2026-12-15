@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.schoolvidget",
+      "sha256_cert_fingerprints": [
+        "10:A1:27:51:A3:70:E7:3A:09:C6:49:C9:63:B7:37:E7:EB:2B:00:03:1E:B5:0C:25:1B:B5:4D:61:ED:C0:34:BF"
+      ]
+    }
+  }
+]
