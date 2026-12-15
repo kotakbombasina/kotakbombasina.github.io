@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Открыть расписание</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #0b0f16; color: #eef2fa; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; padding: 24px; box-sizing: border-box; }
+  main { max-width: 420px; text-align: center; }
+  h1 { font-size: 22px; font-weight: 600; }
+  p { color: #8b96ab; font-size: 14px; }
+  a.btn { display: block; margin: 16px 0; padding: 14px 18px; border-radius: 14px; background: #9db4ff; color: #0b1020; text-decoration: none; font-weight: 600; }
+  a.secondary { background: transparent; color: #8b96ab; border: 1px solid #2a3346; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Расписание уроков</h1>
+  <p>Открываем приложение «Школьный виджет»…</p>
+  <a class="btn" id="open" href="#">Открыть в приложении</a>
+  <a class="btn secondary" href="https://github.com/kotakbombasina/school-widget/releases">Установить приложение</a>
+</main>
+<script>
+(function () {
+  var q = location.search || "";
+  var link = "schoolvidget://import" + q;
+  document.getElementById("open").href = link;
+  setTimeout(function () { location.href = link; }, 300);
+})();
+</script>
+</body>
+</html>
