@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "ru.schoolvidget",
       "sha256_cert_fingerprints": [
-        "10:A1:27:51:A3:70:E7:3A:09:C6:49:C9:63:B7:37:E7:EB:2B:00:03:1E:B5:0C:25:1B:B5:4D:61:ED:C0:34:BF"
+        "10:A1:27:51:A3:70:E7:3A:09:C6:49:C9:63:B7:37:E7:EB:2B:00:03:1E:B5:0C:25:1B:B5:4D:61:ED:C0:34:BF",
+        "CD:3C:00:97:98:32:A9:38:F2:B3:4B:EE:E2:A1:92:8E:3C:15:6B:3D:ED:64:72:F6:24:BD:CA:25:76:B2:19:58"
       ]
     }
   }
